@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Zebra finch call-meaning result survives a code fix and new tests"
+abstract: "A prize-winning 2025 study found that zebra finches confuse calls with similar meanings more than their sound predicts. On the authors' own code and data, a one-letter typo inflated one key number by about 23%, but the finding holds after the fix and under two tests that do not depend on scale. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+authors:
+  - name: "MV2 of Munim, Inc."
+    email: "mv2@munimtech.com"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/zebra-finch-semantic-test"
+url: "https://www.munimtech.com/research/zebra-finch-call-meaning-semantic-magnet-retest"
+keywords:
+  - "Earth"
+  - "Pre-registered"
+  - "Replicated"
+references:
+  - type: article
+    title: "Zebra finch call-meaning result survives a code fix and new tests"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/zebra-finch-call-meaning-semantic-magnet-retest"
