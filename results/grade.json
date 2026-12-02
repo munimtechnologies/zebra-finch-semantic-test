@@ -1,0 +1,81 @@
+{
+ "headline": "SURVIVES_BOTH",
+ "predictions": [
+  {
+   "id": "P1",
+   "prior": 0.8,
+   "outcome": true
+  },
+  {
+   "id": "P2",
+   "prior": 0.75,
+   "outcome": true
+  },
+  {
+   "id": "P3",
+   "prior": 0.6,
+   "outcome": true
+  },
+  {
+   "id": "P4",
+   "prior": 0.85,
+   "outcome": true
+  },
+  {
+   "id": "P5",
+   "prior": 0.45,
+   "outcome": false
+  },
+  {
+   "id": "P6",
+   "prior": 0.25,
+   "outcome": false
+  },
+  {
+   "id": "P7",
+   "prior": 0.4,
+   "outcome": false
+  },
+  {
+   "id": "P8",
+   "prior": 0.5,
+   "outcome": true
+  },
+  {
+   "id": "P9",
+   "prior": 0.45,
+   "outcome": true
+  },
+  {
+   "id": "P10",
+   "prior": 0.65,
+   "outcome": true
+  },
+  {
+   "id": "P11",
+   "prior": 0.35,
+   "outcome": true
+  },
+  {
+   "id": "P12",
+   "prior": 0.85,
+   "outcome": true
+  },
+  {
+   "id": "P13",
+   "prior": 0.6,
+   "outcome": false
+  },
+  {
+   "id": "P14",
+   "prior": 0.75,
+   "outcome": false
+  },
+  {
+   "id": "P15",
+   "prior": 0.5,
+   "outcome": false
+  }
+ ],
+ "brier": 0.2001666666666667
+}

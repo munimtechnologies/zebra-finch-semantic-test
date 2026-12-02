@@ -1,0 +1,24 @@
+{
+ "zip": "/data/zenodo-15795568/zebra-finch-semantic-category-3.0.zip",
+ "exists": true,
+ "md5_ok": true,
+ "arms_run": [
+  "asis",
+  "fixed",
+  "noshift"
+ ],
+ "asis_ok": true,
+ "semantic_groups_source": "notebook",
+ "shapes": {
+  "confMatTot": [
+   11,
+   11
+  ],
+  "confMatCountAcoustic": [
+   45,
+   11,
+   11
+  ]
+ },
+ "behaviour_asis_negative_offdiag": 0
+}
