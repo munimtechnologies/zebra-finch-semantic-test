@@ -1,0 +1,61 @@
+{
+ "headline": "HOLDS_ALL",
+ "predictions": [
+  {
+   "id": "G1",
+   "prior": 0.5,
+   "outcome": true
+  },
+  {
+   "id": "G2",
+   "prior": 0.7,
+   "outcome": true
+  },
+  {
+   "id": "G3",
+   "prior": 0.65,
+   "outcome": true
+  },
+  {
+   "id": "G4",
+   "prior": 0.5,
+   "outcome": true
+  },
+  {
+   "id": "G5",
+   "prior": 0.6,
+   "outcome": true
+  },
+  {
+   "id": "G6",
+   "prior": 0.85,
+   "outcome": true
+  },
+  {
+   "id": "G7",
+   "prior": 0.55,
+   "outcome": true
+  },
+  {
+   "id": "G8",
+   "prior": 0.55,
+   "outcome": true
+  },
+  {
+   "id": "G9",
+   "prior": 0.7,
+   "outcome": true
+  },
+  {
+   "id": "G10",
+   "prior": 0.8,
+   "outcome": true
+  },
+  {
+   "id": "G11",
+   "prior": 0.4,
+   "outcome": true
+  }
+ ],
+ "brier": 0.16272727272727272
+}

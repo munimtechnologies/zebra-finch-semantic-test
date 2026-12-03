@@ -1,0 +1,21 @@
+{
+ "record": "15795568",
+ "url": "https://zenodo.org/api/records/15795568/files/theunissenlab/zebra-finch-semantic-category-3.0.zip/content",
+ "expected_md5": "eb041f1c9928a7feadb206ef955168e6",
+ "expected_size": 99341119,
+ "api": {
+  "title": "theunissenlab/zebra-finch-semantic-category: Resubmission July 2025",
+  "version": "3.0",
+  "license": "cc-by-4.0",
+  "files": [
+   {
+    "key": "theunissenlab/zebra-finch-semantic-category-3.0.zip",
+    "size": 99341119,
+    "checksum": "md5:eb041f1c9928a7feadb206ef955168e6"
+   }
+  ]
+ },
+ "md5": "eb041f1c9928a7feadb206ef955168e6",
+ "size": 99341119,
+ "ok": true
+}

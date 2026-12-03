@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Zebra finch call-meaning result survives a code fix and new tests"
-abstract: "A prize-winning 2025 study found that zebra finches confuse calls with similar meanings more than their sound predicts. On the authors' own code and data, a one-letter typo inflated one key number by about 23%, but the finding holds after the fix and under two tests that do not depend on scale. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+title: "Zebra finch call-meaning result holds against stronger sound models"
+abstract: "A prize-winning 2025 study (Elie et al., Science 389:1210) found that zebra finches confuse calls with similar meanings more than their sound predicts. Stage 1 of this pre-registered re-test, on the authors' own code and data, found a one-letter typo that inflated one key number by about 23%, but the finding held after the fix and under two scale-free tests (exact p = 0.0021). Stage ZF2 replaced the paper's single acoustic baseline with five bird-grouped classifiers, two distribution distances and all eight distances jointly: the same-meaning excess stays significant with song (p 0.0025 to 0.016), but distribution-level acoustic distances absorb about a third to a half of it. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
 authors:
   - name: "MV2 of Munim, Inc."
     email: "mv2@munimtech.com"
@@ -13,9 +13,12 @@ keywords:
   - "Earth"
   - "Pre-registered"
   - "Replicated"
+  - "zebra finch"
+  - "animal communication"
+  - "semantic categories"
 references:
   - type: article
-    title: "Zebra finch call-meaning result survives a code fix and new tests"
+    title: "Zebra finch call-meaning result holds against stronger sound models"
     authors:
       - name: "MV2 of Munim, Inc."
     year: 2026
